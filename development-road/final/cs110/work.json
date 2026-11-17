@@ -8,7 +8,8 @@
     "path": "arcade",
     "selected": [
       "save",
-      "external"
+      "external",
+      "modular"
     ],
     "engine": "Unity / C#",
     "gitEvidence": ".",
