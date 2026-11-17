@@ -3,20 +3,20 @@
   "course": "CS110",
   "name": "Leah Aluni",
   "work": {
-    "project": "A story worth playing",
+    "project": "Bounty Hunters",
     "path": "story",
     "selected": [
       "save"
     ],
     "engine": "Unity / C#",
-    "gitEvidence": "",
-    "ai": "",
-    "aiVerify": "",
-    "notes": "",
+    "gitEvidence": ".",
+    "ai": ".",
+    "aiVerify": ".",
+    "notes": ".",
     "plan": "",
     "availability": "",
     "service": "",
-    "role": "Developer",
+    "role": "Team Lead",
     "board": {
       "nodes": [],
       "edges": [],
