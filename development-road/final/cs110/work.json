@@ -23,7 +23,7 @@
     "ai": ".",
     "aiVerify": ".",
     "notes": ".",
-    "plan": "We chose this story because we wanted to do a Cyberpunk esk",
+    "plan": "Build",
     "availability": "",
     "service": "",
     "supportMode": "team",
@@ -114,7 +114,7 @@
     "huddle": {
       "stage": 2,
       "returned": true,
-      "goal": "A playable area and a working avatar",
+      "goal": "A playable area and a working avatar within our Dystopian Cyberpunk",
       "personal": "As Team Lead, I will handle the paperwork and divvy out tasks for the team to handle.",
       "questions": "None"
     },
