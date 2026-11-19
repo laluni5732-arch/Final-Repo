@@ -1,36 +1,236 @@
 {
   "schema": "final-road-work-v1",
+  "payloadVersion": 2,
   "course": "CS110",
   "name": "Leah Aluni",
   "work": {
-    "project": "A story worth playing",
-    "path": "story",
+    "project": "Bounty Hunters",
+    "projectDescription": "Cyber Bounty Hunter\n\nDATA\n\nAugmented reality\nCyberpunk \nHSC - Araska esk company/Mega Corpo\nEvil Synths\nEvil cyborgs\nSymbiotes \nSpace is possible in this world - What is available?\nCentered city - What name is it? \n\n3D world- Highlighted portion is our Game for the assignment\n\nHow does the player get to the bountys? Gameplay Loop Routes\n- Route 1: Info Brokers (Expensive/Straight to the point/Reputation System Audience: Speedrunner)\n(Arcade Mode: Use the Info Broker, FIght powered up Enemies back to back, Select Race: Each has drawbacks and buffs,) \n- Route 2: Investigating Clues (Longer Game loop but hidden story layer revealed)\n\nPremise \nBounty Hunters find evil synths, cyborgs, symbiotes, and living beings. Player gets credits for completing tasks/bounties which contribute to general living (Upgrades/Better housing)\n\nRogue Products - Cyborgs, Synth (Detroit become human), Symbiotes\n\nRogues/Criminals: Normal people/Aliens\n\nPlayer: They could choose their own race, Basically hunting down their own people. \n\nStory:\n Light Backstory of the CIty and the PC \nWho what when why when?\nFocused on the city and the reasons why the bounty hunter is hunting these rogues and why they are here. \nInner Story hidden under gameplay\n\n\nWorld building\nNeon Signs\nDystopian Vibe\nDark\nSlums\nTall buildings\nAlleyways \nHovercrafts\nWatchposts/Camera\nBig Brother\nPropganda On every street\nLack of Trees/Greenery is Scarce (Only found in higher districts\nBasic Needs Expensive",
+    "path": "arcade",
     "selected": [
-      "save"
+      "save",
+      "branch",
+      "settings",
+      "external",
+      "modular",
+      "levels",
+      "dialogue",
+      "tests"
     ],
     "engine": "Unity / C#",
-    "gitEvidence": "",
-    "ai": "",
-    "aiVerify": "",
-    "notes": "",
+    "environmentTest": true,
+    "gitEvidence": ".",
+    "ai": ".",
+    "aiVerify": ".",
+    "notes": ".",
     "plan": "",
     "availability": "",
     "service": "",
-    "role": "Developer",
+    "supportMode": "team",
+    "role": "Team Lead",
     "board": {
-      "nodes": [],
-      "edges": [],
+      "nodes": [
+        {
+          "id": "babfd588-9cfe-4211-8be4-19c932bd26a0",
+          "kind": "box",
+          "x": 20,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: working project",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2",
+          "kind": "box",
+          "x": 210,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "fc08ae0d-e027-453d-b104-84319cc10942",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
+          "kind": "box",
+          "x": 590,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "78daeca2-db94-467f-b75f-939ff49ef70e",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "babfd588-9cfe-4211-8be4-19c932bd26a0",
+          "to": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2"
+        },
+        {
+          "from": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2",
+          "to": "fc08ae0d-e027-453d-b104-84319cc10942"
+        },
+        {
+          "from": "fc08ae0d-e027-453d-b104-84319cc10942",
+          "to": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1"
+        },
+        {
+          "from": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
+          "to": "78daeca2-db94-467f-b75f-939ff49ef70e"
+        }
+      ],
       "strokes": []
     },
     "huddle": {
-      "stage": 0,
-      "returned": false,
-      "goal": "",
-      "personal": "",
-      "questions": ""
+      "stage": 2,
+      "returned": true,
+      "goal": "A playable area and a working avatar",
+      "personal": "As Team Lead, I will handle the paperwork and divvy out tasks for",
+      "questions": "None"
     },
     "evidence": {},
+    "dailyDraft": {
+      "meeting": "CS110-2026-11-17",
+      "worked": "I worked on getting our group together and sorted out. Opening Github and placing our game into it",
+      "next": "Tasks will be assigned to each member! Two will work together while",
+      "blocker": "",
+      "evidence": ""
+    },
+    "requirements": [
+      {
+        "id": "core",
+        "code": "R01",
+        "title": "Working project foundation",
+        "evidence": "Working source and build (60); authored program logic (35); meaningful tests (20); run guide and evidence map (20); individual explanation (15)."
+      },
+      {
+        "id": "save",
+        "code": "R02",
+        "title": "Save and restore progress",
+        "evidence": "Save meaningful state; close and reopen the program; demonstrate correct restoration and invalid-file handling."
+      },
+      {
+        "id": "branch",
+        "code": "R03",
+        "title": "Branching story or mission state",
+        "evidence": "Demonstrate at least two meaningful outcomes, their conditions and a state-transition test."
+      },
+      {
+        "id": "settings",
+        "code": "R04",
+        "title": "Settings that persist",
+        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
+      },
+      {
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
+      },
+      {
+        "id": "modular",
+        "code": "R09",
+        "title": "Modular architecture",
+        "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
+      },
+      {
+        "id": "levels",
+        "code": "R15",
+        "title": "Three distinct levels or scenarios",
+        "evidence": "Deliver three complete, meaningfully different scenarios using shared systems and test each."
+      },
+      {
+        "id": "dialogue",
+        "code": "R06",
+        "title": "Reusable dialogue or interaction system",
+        "evidence": "Use data-driven interactions in more than one situation; show how new content can be added."
+      },
+      {
+        "id": "tests",
+        "code": "R10",
+        "title": "Automated regression tests",
+        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      }
+    ],
     "tasks": [],
-    "dailyNotes": []
-  }
+    "dailyNotes": [
+      {
+        "date": "2026-11-17",
+        "revision": 1,
+        "worked": "I worked on getting our group together and sorted out. Opening Github and placing our game into it",
+        "next": "Tasks will be assigned to each member! Two will work together while",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      }
+    ]
+  },
+  "team": {
+    "name": "Human Systems Check",
+    "mode": "team",
+    "project": "Bounty Hunters",
+    "projectRepo": "",
+    "members": [
+      {
+        "name": "Leah Aluni",
+        "role": "Team Lead"
+      },
+      {
+        "name": "Andy Jimenez",
+        "role": "Developer"
+      },
+      {
+        "name": "Christopher Guillen",
+        "role": "Game organizer / Creative Co-director"
+      },
+      {
+        "name": "Caleb Jackson",
+        "role": "Researcher"
+      },
+      {
+        "name": "Nick 3",
+        "role": "Developer"
+      },
+      {
+        "name": "George Arbache",
+        "role": "Idea Pitcher"
+      }
+    ]
+  },
+  "sharedPlan": {
+    "goal": "",
+    "plan": "",
+    "tasks": []
+  },
+  "completedReports": []
 }
