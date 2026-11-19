@@ -114,8 +114,8 @@
     "huddle": {
       "stage": 2,
       "returned": true,
-      "goal": "A playable / area",
-      "personal": "",
+      "goal": "A playable area and a working avatar",
+      "personal": "As Team Lead, I will handle the paper work and divvy out tasks for",
       "questions": ""
     },
     "evidence": {},
@@ -183,7 +183,17 @@
       }
     ],
     "tasks": [],
-    "dailyNotes": []
+    "dailyNotes": [
+      {
+        "date": "2026-11-17",
+        "revision": 1,
+        "worked": "I worked on getting our group together and sorted out. Opening Github and placing our game into it",
+        "next": "Tasks will be assigned to each member! Two will work together while",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      }
+    ]
   },
   "team": {
     "name": "Human Systems Check",
