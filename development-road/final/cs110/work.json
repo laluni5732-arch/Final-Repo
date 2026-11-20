@@ -37,7 +37,7 @@
           "y": 0,
           "w": 150,
           "h": 70,
-          "text": "Goal: Testing Star Req's",
+          "text": "Goal: Creating a Playable Area and Movement around it",
           "owner": "",
           "due": "",
           "description": ""
@@ -45,8 +45,8 @@
         {
           "id": "a582b38d-dd76-406f-b13f-086fa8f03828",
           "kind": "box",
-          "x": 200.89356885420455,
-          "y": 78.00052945016051,
+          "x": 137.00794046032684,
+          "y": 105.66256230188483,
           "w": 150,
           "h": 70,
           "text": "",
