@@ -122,7 +122,7 @@
     "dailyDraft": {
       "meeting": "CS110-2026-11-19",
       "worked": "Today I gave tasks and invited Samuel into our group. I think they'll be a great asset to our team so long as they acknowledge their own issues and follow what I asked of them (AKA Standing up and being involved with our group talks)",
-      "next": "I will be pushing out some paperwork to reopen some assignments",
+      "next": "I will be pushing out some paperwork to reopen some assignments as well as keeping my team updated and accountable for their assigned deadlines.",
       "blocker": "",
       "evidence": ""
     },
@@ -182,7 +182,19 @@
         "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
       }
     ],
-    "tasks": [],
+    "tasks": [
+      {
+        "id": "12ca2bff-d870-44d1-8455-9524cc1da7ae",
+        "title": "",
+        "owner": "Leah Aluni",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ],
     "dailyNotes": [
       {
         "date": "2026-11-17",
@@ -198,6 +210,15 @@
         "revision": 1,
         "worked": "Today I gave tasks and invited Samuel into our group. I think they'll be a great asset to our team so long as they acknowledge their own issues and follow what I asked of them (AKA Standing up and being involved with our group talks)",
         "next": "I will be pushing out some paperwork to reopen some assignments",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 2,
+        "worked": "Today I gave tasks and invited Samuel into our group. I think they'll be a great asset to our team so long as they acknowledge their own issues and follow what I asked of them (AKA Standing up and being involved with our group talks)",
+        "next": "I will be pushing out some paperwork to reopen some assignments as well as keeping my team updated and accountable for their assigned deadlines.",
         "blocker": "",
         "evidence": "",
         "tasks": []
