@@ -31,30 +31,6 @@
     "board": {
       "nodes": [
         {
-          "id": "babfd588-9cfe-4211-8be4-19c932bd26a0",
-          "kind": "box",
-          "x": 20,
-          "y": 24.29710166727051,
-          "w": 150,
-          "h": 70,
-          "text": "Creating Team Tasks against Star Req's",
-          "owner": "",
-          "due": "",
-          "description": ""
-        },
-        {
-          "id": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2",
-          "kind": "box",
-          "x": 176.17611288704506,
-          "y": 390.70899415412606,
-          "w": 150,
-          "h": 70,
-          "text": "Inputs: code + assets",
-          "owner": "",
-          "due": "",
-          "description": ""
-        },
-        {
           "id": "fc08ae0d-e027-453d-b104-84319cc10942",
           "kind": "box",
           "x": 390.89356885420443,
@@ -92,14 +68,6 @@
         }
       ],
       "edges": [
-        {
-          "from": "babfd588-9cfe-4211-8be4-19c932bd26a0",
-          "to": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2"
-        },
-        {
-          "from": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2",
-          "to": "fc08ae0d-e027-453d-b104-84319cc10942"
-        },
         {
           "from": "fc08ae0d-e027-453d-b104-84319cc10942",
           "to": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1"
