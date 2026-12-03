@@ -15,7 +15,8 @@
       "modular",
       "levels",
       "dialogue",
-      "tests"
+      "tests",
+      "inventory"
     ],
     "engine": "Unity / C#",
     "environmentTest": true,
@@ -196,6 +197,12 @@
         "code": "R10",
         "title": "Automated regression tests",
         "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      },
+      {
+        "id": "inventory",
+        "code": "R05",
+        "title": "Inventory or structured collection",
+        "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
       }
     ],
     "tasks": [
