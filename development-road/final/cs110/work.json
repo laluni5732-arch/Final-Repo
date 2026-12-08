@@ -34,17 +34,34 @@
         {
           "id": "50bb2f8b-1876-4062-be7a-02aa1210c281",
           "kind": "box",
-          "x": 14.925373134328368,
-          "y": 115.01316944688324,
+          "x": 0,
+          "y": 119.02208929354208,
           "w": 150,
           "h": 70,
           "text": "Goal: Creating a Playable Area and Movement around it",
           "owner": "Nick 3",
           "due": "",
           "description": ""
+        },
+        {
+          "id": "37650ab9-84a2-44ff-8590-4209b2a16ee7",
+          "kind": "box",
+          "x": 136.83846470600787,
+          "y": 26.31642519124364,
+          "w": 150,
+          "h": 70,
+          "text": "",
+          "owner": "",
+          "due": "",
+          "description": ""
         }
       ],
-      "edges": [],
+      "edges": [
+        {
+          "from": "50bb2f8b-1876-4062-be7a-02aa1210c281",
+          "to": "37650ab9-84a2-44ff-8590-4209b2a16ee7"
+        }
+      ],
       "strokes": []
     },
     "huddle": {
