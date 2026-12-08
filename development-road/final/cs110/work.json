@@ -34,98 +34,17 @@
         {
           "id": "50bb2f8b-1876-4062-be7a-02aa1210c281",
           "kind": "box",
-          "x": 5.798452020398145,
-          "y": 0,
+          "x": 14.925373134328368,
+          "y": 115.01316944688324,
           "w": 150,
           "h": 70,
           "text": "Goal: Creating a Playable Area and Movement around it",
-          "owner": "",
-          "due": "",
-          "description": ""
-        },
-        {
-          "id": "a582b38d-dd76-406f-b13f-086fa8f03828",
-          "kind": "box",
-          "x": 137.00794046032684,
-          "y": 105.66256230188483,
-          "w": 150,
-          "h": 70,
-          "text": "",
-          "owner": "",
-          "due": "",
-          "description": ""
-        },
-        {
-          "id": "0745e45b-75cd-47c8-aa8e-ffc56e570921",
-          "kind": "box",
-          "x": 400,
-          "y": 170,
-          "w": 150,
-          "h": 70,
-          "text": "",
-          "owner": "",
-          "due": "",
-          "description": ""
-        },
-        {
-          "id": "ce9f7d7d-3f2b-4c0c-9ce0-0101112e8ac0",
-          "kind": "box",
-          "x": 590,
-          "y": 167.51494913411506,
-          "w": 150,
-          "h": 70,
-          "text": "",
-          "owner": "",
-          "due": "",
-          "description": ""
-        },
-        {
-          "id": "eb94da80-da4c-4eab-8524-9b10cf75193b",
-          "kind": "box",
-          "x": 780,
-          "y": 170,
-          "w": 150,
-          "h": 70,
-          "text": "",
-          "owner": "",
-          "due": "",
-          "description": ""
-        },
-        {
-          "id": "797dacbe-0d98-43e2-970a-1a66c92976f9",
-          "kind": "box",
-          "x": 404.38245806798545,
-          "y": 42.07659033883226,
-          "w": 150,
-          "h": 70,
-          "text": "",
-          "owner": "",
+          "owner": "Nick 3",
           "due": "",
           "description": ""
         }
       ],
-      "edges": [
-        {
-          "from": "50bb2f8b-1876-4062-be7a-02aa1210c281",
-          "to": "a582b38d-dd76-406f-b13f-086fa8f03828"
-        },
-        {
-          "from": "a582b38d-dd76-406f-b13f-086fa8f03828",
-          "to": "0745e45b-75cd-47c8-aa8e-ffc56e570921"
-        },
-        {
-          "from": "0745e45b-75cd-47c8-aa8e-ffc56e570921",
-          "to": "ce9f7d7d-3f2b-4c0c-9ce0-0101112e8ac0"
-        },
-        {
-          "from": "ce9f7d7d-3f2b-4c0c-9ce0-0101112e8ac0",
-          "to": "eb94da80-da4c-4eab-8524-9b10cf75193b"
-        },
-        {
-          "from": "a582b38d-dd76-406f-b13f-086fa8f03828",
-          "to": "797dacbe-0d98-43e2-970a-1a66c92976f9"
-        }
-      ],
+      "edges": [],
       "strokes": []
     },
     "huddle": {
