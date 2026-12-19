@@ -157,27 +157,27 @@
         "done": true
       },
       "levels": {
-        "result": "",
-        "test": "",
+        "result": "The Slums, The Rich area, and the Suburbs",
+        "test": "Three different option",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R15-Three%20district%20levels%20or%20scenarios",
         "done": true
       },
       "dialogue": {
-        "result": "",
-        "test": "",
+        "result": "Shop dialogue!",
+        "test": "Player interacts with shopkeep or NPC >Player clicks dialogue options > Player and NPC has dialogue",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R06-Reusable%20Dialogue%20or%20Interaction%20System",
         "done": true
       },
       "tests": {
-        "result": "The Generation of the vans in levels",
-        "test": "",
+        "result": "The Generation of the van in mission levels",
+        "test": "Generate the van in the playarea of a mission >Placing the van where it needs to be >It was placed into a wall",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R06-Reusable%20Dialogue%20or%20Interaction%20System",
         "done": true
       },
       "inventory": {
-        "result": "",
-        "test": "",
-        "link": "",
+        "result": "Clicking, Dragging, Shift Clicking",
+        "test": "Player gains an item > It is placed into their inventory >Item is in the inventory",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R05-Inventory%20or%20Structured%20Collection",
         "done": true
       }
     },
