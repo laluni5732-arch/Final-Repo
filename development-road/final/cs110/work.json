@@ -139,26 +139,26 @@
         "done": true
       },
       "settings": {
-        "result": "",
+        "result": "You can change volume settings, graphics",
         "test": "",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R04-Settings%20that%20Persist",
         "done": true
       },
       "external": {
-        "result": "",
-        "test": "",
+        "result": "Playtests were posted in the file under a readme.",
+        "test": "Playtesters play the game > No bugs at all :) >There were alot we were missing",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R13-External%20Playtest%20and%20Revision",
         "done": true
       },
       "modular": {
-        "result": "",
-        "test": "",
+        "result": "Story beat between the Player and his daughter",
+        "test": "Player chooses two paths > One leads to the player dying and saving the daughter, the other leads to killing the daughter and paying off his debt > Player has to made a decision between the two",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R09-Modular%20Architecture",
         "done": true
       },
       "levels": {
         "result": "The Slums, The Rich area, and the Suburbs",
-        "test": "Three different option",
+        "test": "Three different levels > Three areas that the player has to work towards > Areas are blocked until the player levels up",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R15-Three%20district%20levels%20or%20scenarios",
         "done": true
       },
