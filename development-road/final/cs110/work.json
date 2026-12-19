@@ -119,12 +119,19 @@
       "personal": "As Team Lead, I will handle the paperwork and divvy out tasks for the team to handle.",
       "questions": "None"
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      }
+    },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-01",
-      "worked": "I worked on some paperwork for the team and reopening the assignments for Andy. I also gave out tasks to the team for today.",
-      "next": "Tonight, I hope to get some things finished with the google docs. I also need to converge the team doc into a Master Doc so that everyone can find information in one spot.",
-      "blocker": "Nothing is realistically stopping me from completing this. one thing I need help with would possibly be making the map look better and creating a better environment for the player.",
+      "meeting": "CS110-2026-12-17",
+      "worked": "PLAYTESTS PLAYTESTS And submissions!",
+      "next": "Try not to lose my mind :)",
+      "blocker": "",
       "evidence": ""
     },
     "requirements": [
@@ -263,6 +270,60 @@
         "revision": 2,
         "worked": "Today I gave tasks and invited Samuel into our group. I think they'll be a great asset to our team so long as they acknowledge their own issues and follow what I asked of them (AKA Standing up and being involved with our group talks)",
         "next": "I will be pushing out some paperwork to reopen some assignments as well as keeping my team updated and accountable for their assigned deadlines.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "I lead the team and directed them throughout.",
+        "next": "Check in's",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "I lead the team and directed them throughout.",
+        "next": "Working on playtesters and giving out jobs",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "Same thing as last time, Directed as team lead",
+        "next": "Work on ensuring that  my team is still working",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "Worked with my team and created things for the game.",
+        "next": "Playtest revisions",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-15",
+        "revision": 1,
+        "worked": "Team lead paper work yaay",
+        "next": "Playtests AAAUUGHH",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "PLAYTESTS PLAYTESTS And submissions!",
+        "next": "Try not to lose my mind :)",
         "blocker": "",
         "evidence": "",
         "tasks": []
