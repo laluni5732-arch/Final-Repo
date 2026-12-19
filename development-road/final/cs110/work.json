@@ -121,7 +121,7 @@
     },
     "evidence": {
       "core": {
-        "result": "This is the main play area of our game!",
+        "result": "",
         "test": "",
         "link": "",
         "done": true
