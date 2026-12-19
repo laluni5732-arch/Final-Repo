@@ -297,34 +297,34 @@
       },
       {
         "id": "a1838728-8450-45f3-ac8f-15ccaa149695",
-        "title": "",
+        "title": "Assets",
         "owner": "George Arbache",
-        "due": "",
+        "due": "2026-12-18T08:00",
         "done": false,
         "result": "",
-        "description": "",
+        "description": "Looked for assets",
         "nodeId": "",
         "dependsOn": []
       },
       {
         "id": "1022bd23-24e4-4105-a347-e66d11b9a7b7",
-        "title": "",
+        "title": "Story ending",
         "owner": "Caleb Jackson 2",
-        "due": "",
+        "due": "2026-12-18T08:25",
         "done": false,
         "result": "",
-        "description": "",
+        "description": "Made the ending and the two pathways",
         "nodeId": "",
         "dependsOn": []
       },
       {
         "id": "cdd9b4c4-557d-42e5-aacb-ec4428afd699",
-        "title": "",
+        "title": "Artist",
         "owner": "Samuel Leal_2",
-        "due": "",
+        "due": "2026-12-18T08:25",
         "done": false,
         "result": "",
-        "description": "",
+        "description": "Created out logo",
         "nodeId": "",
         "dependsOn": []
       }
@@ -544,6 +544,72 @@
         "done": false,
         "result": "",
         "description": "Story planning",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "309d2554-81cd-4187-ba1a-88a868254466",
+        "title": "Team lead",
+        "owner": "Leah Aluni",
+        "due": "2026-12-18T20:00",
+        "done": false,
+        "result": "",
+        "description": "Team lead things",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "dc0b530f-ba1a-427a-9cef-b42ff9f08b7c",
+        "title": "Storyboarding and Asset searching",
+        "owner": "Christopher Guillen",
+        "due": "2026-12-18T20:01",
+        "done": false,
+        "result": "",
+        "description": "Assets and Story",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "c66fba4a-ab08-4e66-9075-a4600b3ebfc3",
+        "title": "Lead Developer",
+        "owner": "Nick 3",
+        "due": "2026-12-18T08:25",
+        "done": false,
+        "result": "",
+        "description": "Coding",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "a1838728-8450-45f3-ac8f-15ccaa149695",
+        "title": "Assets",
+        "owner": "George Arbache",
+        "due": "2026-12-18T08:00",
+        "done": false,
+        "result": "",
+        "description": "Looked for assets",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "1022bd23-24e4-4105-a347-e66d11b9a7b7",
+        "title": "Story ending",
+        "owner": "Caleb Jackson 2",
+        "due": "2026-12-18T08:25",
+        "done": false,
+        "result": "",
+        "description": "Made the ending and the two pathways",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "cdd9b4c4-557d-42e5-aacb-ec4428afd699",
+        "title": "Artist",
+        "owner": "Samuel Leal_2",
+        "due": "2026-12-18T08:25",
+        "done": false,
+        "result": "",
+        "description": "Created out logo",
         "nodeId": "",
         "dependsOn": []
       }
