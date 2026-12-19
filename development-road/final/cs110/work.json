@@ -264,23 +264,23 @@
       },
       {
         "id": "node-fc08ae0d-e027-453d-b104-84319cc10942",
-        "title": "",
+        "title": "Researcher",
         "owner": "Caleb Jackson 2",
         "due": "2026-12-19T00:06",
         "done": false,
         "result": "",
-        "description": "",
+        "description": "Assets",
         "nodeId": "fc08ae0d-e027-453d-b104-84319cc10942",
         "dependsOn": []
       },
       {
         "id": "node-b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
-        "title": "",
+        "title": "Team Lead",
         "owner": "Leah Aluni",
         "due": "2026-12-19T00:06",
         "done": false,
         "result": "",
-        "description": "",
+        "description": "Team lead things",
         "nodeId": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
         "dependsOn": [
           "node-fc08ae0d-e027-453d-b104-84319cc10942"
@@ -288,12 +288,12 @@
       },
       {
         "id": "node-78daeca2-db94-467f-b75f-939ff49ef70e",
-        "title": "",
-        "owner": "Leah Aluni",
+        "title": "Coded the game",
+        "owner": "Nick 3",
         "due": "2026-12-19T00:06",
         "done": false,
         "result": "",
-        "description": "",
+        "description": "Coder",
         "nodeId": "78daeca2-db94-467f-b75f-939ff49ef70e",
         "dependsOn": [
           "node-b3fb7802-57b0-43ea-9d87-9db2cf29fed1"
@@ -302,11 +302,33 @@
       {
         "id": "0dffb9e3-ba13-4c75-8ad7-17ee18acee47",
         "title": "",
-        "owner": "Leah Aluni",
-        "due": "",
+        "owner": "Christopher Guillen",
+        "due": "2026-12-19T00:13",
         "done": false,
         "result": "",
         "description": "",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "2a0cdc39-3956-43e1-ac8a-c5dc29e5f8dd",
+        "title": "Pitched Ideas",
+        "owner": "George Arbache",
+        "due": "2026-12-19T00:15",
+        "done": false,
+        "result": "",
+        "description": "Helped Test the game and asset searching",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "49265ab4-21e4-476f-917f-bcb9a4504af2",
+        "title": "Artist/Story",
+        "owner": "Samuel Leal_2",
+        "due": "2026-12-19T00:15",
+        "done": false,
+        "result": "",
+        "description": "The Story",
         "nodeId": "",
         "dependsOn": []
       }
