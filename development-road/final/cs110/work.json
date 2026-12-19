@@ -127,20 +127,20 @@
         "done": true
       },
       "save": {
-        "result": "",
-        "test": "",
+        "result": "Save progress to continue later",
+        "test": "save button > saves the game > Player can return at anytime and continue hunting",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R02-Save%20and%20Restore%20Progress",
         "done": true
       },
       "branch": {
-        "result": "",
-        "test": "",
+        "result": "The Player killing their daughter or The player dying and the daughter is saved",
+        "test": "Player makes a choice > Either the daughter dies or the player does > The player kills daughter or saves her",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R03-Branching%20Story%20or%20Mission%20State",
         "done": true
       },
       "settings": {
         "result": "You can change volume settings, graphics",
-        "test": "",
+        "test": "Changing volume > Lowers the volume > sounds across the game was lowered",
         "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R04-Settings%20that%20Persist",
         "done": true
       },
