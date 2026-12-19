@@ -1,0 +1,10 @@
+namespace GameHUD;
+
+public enum ItemRarity
+{
+	Common,
+	Uncommon,
+	Rare,
+	Epic,
+	Legendary
+}

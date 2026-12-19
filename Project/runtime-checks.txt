@@ -1,0 +1,47 @@
+Assembly-CSharp SHA256 D1414B32B13F8D92D2AAAEE1B93DBBAA5E63B4DE2ABC949531A40E36A74FAEF9
+PASS ended clears live state
+PASS ended restores branch
+PASS ended restores stage and collections
+PASS spared clears live state
+PASS spared restores branch
+PASS spared restores stage and collections
+PASS negative counters clamp to zero
+PASS null ending defaults safely
+PASS version zero rejects stale story data
+PASS duplicate and empty memories ignored
+PASS dialogue callback for Where is the desk?
+PASS dialogue callback for When do I get paid?
+PASS missing save returns no record
+PASS fresh process restores story and independent settings fields via test JSON
+PASS add and inspect
+PASS partial merge leaves three
+PASS full stack refuses retry
+PASS remove existing units only
+PASS empty removal is harmless
+PASS Subs rejects below and allows at threshold
+PASS Subs fallback clearance
+PASS Slums rejects below and allows at threshold
+PASS Slums fallback clearance
+PASS Rich rejects below and allows at threshold
+PASS Rich fallback clearance
+PASS spare dispatch selects daughter
+PASS other choice selects ended
+PASS disabled choice reports reason without calling action
+PASS enabled choice fires once
+PASS closing panel ignores input
+PASS save snapshot to disk
+PASS new process reloads save and separate preferences
+PASS replace existing save
+PASS malformed save rejected
+PASS version zero file rejected
+PASS invalid progress leaves settings intact
+PASS volume and field of view clamp on load
+PASS malformed preferences restore defaults
+PASS clinic requests 35 percent of max health
+PASS exactly 300 seconds still blocked
+PASS 301 seconds allows second treatment
+PASS unclaimed warrant eligible
+PASS downed target allows proof check, no duplicate acceptance
+PASS closed warrant rejects claim and nonrepeatable job
+PASS repeatable job can reopen without paying twice
+45/45 passed

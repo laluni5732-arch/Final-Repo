@@ -1,0 +1,4 @@
+PASS baseline reproduces one interrupted prompt
+PASS rapid inputs wait behind the current prompt
+PASS all three prompts start in order without interruption
+PASS explicit skip stops speech and discards waiting prompts

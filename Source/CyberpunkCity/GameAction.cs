@@ -1,0 +1,36 @@
+namespace CyberpunkCity;
+
+public enum GameAction
+{
+	MoveForward,
+	MoveBack,
+	MoveLeft,
+	MoveRight,
+	Sprint,
+	Jump,
+	Interact,
+	Fire,
+	Aim,
+	Reload,
+	DropItem,
+	Inventory,
+	Flashlight,
+	Ability,
+	MapZoomIn,
+	MapZoomOut,
+	Accelerate,
+	BrakeReverse,
+	SteerLeft,
+	SteerRight,
+	Handbrake,
+	Horn,
+	Headlights,
+	CarCamera,
+	FlipCar,
+	ExitVehicle,
+	TakeWheel,
+	SwitchAbility,
+	WorldMap,
+	SkillsMenu,
+	Armband
+}
