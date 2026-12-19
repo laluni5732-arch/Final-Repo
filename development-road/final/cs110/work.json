@@ -123,7 +123,7 @@
       "core": {
         "result": "Everything works. The game opens and operates as intended.",
         "test": "Opening up the game > Open to the main menu > It opens the game!!!",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R01-Working%20Project%20Foundation",
         "done": true
       },
       "save": {
