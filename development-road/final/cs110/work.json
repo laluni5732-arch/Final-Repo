@@ -129,49 +129,49 @@
       "save": {
         "result": "",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R02-Save%20and%20Restore%20Progress",
         "done": true
       },
       "branch": {
         "result": "",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R03-Branching%20Story%20or%20Mission%20State",
         "done": true
       },
       "settings": {
         "result": "",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R04-Settings%20that%20Persist",
         "done": true
       },
       "external": {
         "result": "",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R13-External%20Playtest%20and%20Revision",
         "done": true
       },
       "modular": {
         "result": "",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R09-Modular%20Architecture",
         "done": true
       },
       "levels": {
         "result": "",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R15-Three%20district%20levels%20or%20scenarios",
         "done": true
       },
       "dialogue": {
         "result": "",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R06-Reusable%20Dialogue%20or%20Interaction%20System",
         "done": true
       },
       "tests": {
-        "result": "",
+        "result": "The Generation of the vans in levels",
         "test": "",
-        "link": "",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R06-Reusable%20Dialogue%20or%20Interaction%20System",
         "done": true
       },
       "inventory": {
