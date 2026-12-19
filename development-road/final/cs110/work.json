@@ -15,7 +15,8 @@
       "modular",
       "levels",
       "dialogue",
-      "tests"
+      "tests",
+      "inventory"
     ],
     "engine": "Unity / C#",
     "environmentTest": true,
@@ -23,69 +24,69 @@
     "ai": ".",
     "aiVerify": ".",
     "notes": ".",
-    "plan": "",
-    "availability": "",
+    "plan": "Building an area that can be played in first and foremost,Everything else will come after",
+    "availability": "Snasss",
     "service": "",
     "supportMode": "team",
     "role": "Team Lead",
     "board": {
       "nodes": [
         {
-          "id": "babfd588-9cfe-4211-8be4-19c932bd26a0",
+          "id": "50bb2f8b-1876-4062-be7a-02aa1210c281",
           "kind": "box",
-          "x": 20,
-          "y": 170,
+          "x": 0,
+          "y": 0,
           "w": 150,
           "h": 70,
-          "text": "Goal: working project",
+          "text": "Storyboarding for the game",
           "owner": "",
           "due": "",
           "description": ""
         },
         {
-          "id": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2",
+          "id": "37650ab9-84a2-44ff-8590-4209b2a16ee7",
           "kind": "box",
-          "x": 210,
-          "y": 170,
+          "x": 254.70070819777703,
+          "y": 0,
           "w": 150,
           "h": 70,
-          "text": "Inputs: code + assets",
+          "text": "Playable map",
           "owner": "",
           "due": "",
           "description": ""
         },
         {
-          "id": "fc08ae0d-e027-453d-b104-84319cc10942",
+          "id": "bca5a5af-978e-4678-92ca-76f7eb1135a0",
           "kind": "box",
-          "x": 400,
-          "y": 170,
+          "x": 127.97264503842271,
+          "y": 59.28479350216489,
           "w": 150,
           "h": 70,
-          "text": "Build: core interaction",
+          "text": "Weapons",
           "owner": "",
           "due": "",
           "description": ""
         },
         {
-          "id": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
+          "id": "5814abc2-7577-4440-bb5f-e400329d25a4",
           "kind": "box",
-          "x": 590,
-          "y": 170,
+          "x": 0,
+          "y": 123.03100389219671,
           "w": 150,
           "h": 70,
-          "text": "Test: expected behavior",
+          "text": "NPCs",
           "owner": "",
           "due": "",
           "description": ""
         },
         {
-          "id": "78daeca2-db94-467f-b75f-939ff49ef70e",
+          "id": "521b83ec-0500-441f-8cb6-4c533f953137",
           "kind": "box",
-          "x": 780,
-          "y": 170,
+          "x": 365.08189563241615,
+          "y": 163.45648794176796,
           "w": 150,
           "h": 70,
-          "text": "Deliver: source + evidence",
+          "text": "New process",
           "owner": "",
           "due": "",
           "description": ""
@@ -93,20 +94,20 @@
       ],
       "edges": [
         {
-          "from": "babfd588-9cfe-4211-8be4-19c932bd26a0",
-          "to": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2"
+          "from": "50bb2f8b-1876-4062-be7a-02aa1210c281",
+          "to": "37650ab9-84a2-44ff-8590-4209b2a16ee7"
         },
         {
-          "from": "fdff4f0b-8ce4-46b3-aff1-7472118d38a2",
-          "to": "fc08ae0d-e027-453d-b104-84319cc10942"
+          "from": "50bb2f8b-1876-4062-be7a-02aa1210c281",
+          "to": "bca5a5af-978e-4678-92ca-76f7eb1135a0"
         },
         {
-          "from": "fc08ae0d-e027-453d-b104-84319cc10942",
-          "to": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1"
+          "from": "50bb2f8b-1876-4062-be7a-02aa1210c281",
+          "to": "5814abc2-7577-4440-bb5f-e400329d25a4"
         },
         {
-          "from": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
-          "to": "78daeca2-db94-467f-b75f-939ff49ef70e"
+          "from": "50bb2f8b-1876-4062-be7a-02aa1210c281",
+          "to": "521b83ec-0500-441f-8cb6-4c533f953137"
         }
       ],
       "strokes": []
@@ -114,15 +115,34 @@
     "huddle": {
       "stage": 2,
       "returned": true,
-      "goal": "A playable area and a working avatar",
-      "personal": "As Team Lead, I will handle the paperwork and divvy out tasks for",
+      "goal": "A playable area and a working avatar within our Dystopian Cyberpunk-like Arcade Game",
+      "personal": "As Team Lead, I will handle the paperwork and divvy out tasks for the team to handle.",
       "questions": "None"
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "This is the main play area of our game!",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "save": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": false
+      },
+      "branch": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      }
+    },
     "dailyDraft": {
-      "meeting": "CS110-2026-11-17",
-      "worked": "I worked on getting our group together and sorted out. Opening Github and placing our game into it",
-      "next": "Tasks will be assigned to each member! Two will work together while",
+      "meeting": "CS110-2026-12-17",
+      "worked": "PLAYTESTS PLAYTESTS And submissions!",
+      "next": "Try not to lose my mind :)",
       "blocker": "",
       "evidence": ""
     },
@@ -180,15 +200,142 @@
         "code": "R10",
         "title": "Automated regression tests",
         "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      },
+      {
+        "id": "inventory",
+        "code": "R05",
+        "title": "Inventory or structured collection",
+        "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
       }
     ],
-    "tasks": [],
+    "tasks": [
+      {
+        "id": "12ca2bff-d870-44d1-8455-9524cc1da7ae",
+        "title": "a",
+        "owner": "Andy Jimenez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "a",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "node-fc08ae0d-e027-453d-b104-84319cc10942",
+        "title": "Build: core interaction",
+        "owner": "Caleb Jackson 2",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "a",
+        "nodeId": "fc08ae0d-e027-453d-b104-84319cc10942",
+        "dependsOn": []
+      },
+      {
+        "id": "node-b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
+        "title": "Test: expected behavior",
+        "owner": "Leah Aluni",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "a",
+        "nodeId": "b3fb7802-57b0-43ea-9d87-9db2cf29fed1",
+        "dependsOn": [
+          "node-fc08ae0d-e027-453d-b104-84319cc10942"
+        ]
+      },
+      {
+        "id": "node-78daeca2-db94-467f-b75f-939ff49ef70e",
+        "title": "Deliver: source + evidence",
+        "owner": "Leah Aluni",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "a",
+        "nodeId": "78daeca2-db94-467f-b75f-939ff49ef70e",
+        "dependsOn": [
+          "node-b3fb7802-57b0-43ea-9d87-9db2cf29fed1"
+        ]
+      }
+    ],
     "dailyNotes": [
       {
         "date": "2026-11-17",
         "revision": 1,
         "worked": "I worked on getting our group together and sorted out. Opening Github and placing our game into it",
         "next": "Tasks will be assigned to each member! Two will work together while",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 1,
+        "worked": "Today I gave tasks and invited Samuel into our group. I think they'll be a great asset to our team so long as they acknowledge their own issues and follow what I asked of them (AKA Standing up and being involved with our group talks)",
+        "next": "I will be pushing out some paperwork to reopen some assignments",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 2,
+        "worked": "Today I gave tasks and invited Samuel into our group. I think they'll be a great asset to our team so long as they acknowledge their own issues and follow what I asked of them (AKA Standing up and being involved with our group talks)",
+        "next": "I will be pushing out some paperwork to reopen some assignments as well as keeping my team updated and accountable for their assigned deadlines.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "I lead the team and directed them throughout.",
+        "next": "Check in's",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "I lead the team and directed them throughout.",
+        "next": "Working on playtesters and giving out jobs",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "Same thing as last time, Directed as team lead",
+        "next": "Work on ensuring that  my team is still working",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "Worked with my team and created things for the game.",
+        "next": "Playtest revisions",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-15",
+        "revision": 1,
+        "worked": "Team lead paper work yaay",
+        "next": "Playtests AAAUUGHH",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "PLAYTESTS PLAYTESTS And submissions!",
+        "next": "Try not to lose my mind :)",
         "blocker": "",
         "evidence": "",
         "tasks": []
@@ -214,16 +361,20 @@
         "role": "Game organizer / Creative Co-director"
       },
       {
-        "name": "Caleb Jackson",
-        "role": "Researcher"
-      },
-      {
         "name": "Nick 3",
-        "role": "Developer"
+        "role": "Lead Developer"
       },
       {
         "name": "George Arbache",
         "role": "Idea Pitcher"
+      },
+      {
+        "name": "Caleb Jackson 2",
+        "role": "Researcher"
+      },
+      {
+        "name": "Samuel Leal_2",
+        "role": "Developer/Story Board"
       }
     ]
   },
