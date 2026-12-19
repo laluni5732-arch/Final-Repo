@@ -121,8 +121,8 @@
     },
     "evidence": {
       "core": {
-        "result": "",
-        "test": "",
+        "result": "Everything works",
+        "test": "Opening up the game > Open to the main menu > It opens the game!!!",
         "link": "",
         "done": true
       },
@@ -130,9 +130,51 @@
         "result": "",
         "test": "",
         "link": "",
-        "done": false
+        "done": true
       },
       "branch": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "settings": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "external": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "modular": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "levels": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "dialogue": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "tests": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "inventory": {
         "result": "",
         "test": "",
         "link": "",
