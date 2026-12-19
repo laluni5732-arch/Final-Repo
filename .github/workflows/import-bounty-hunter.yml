@@ -1,0 +1,83 @@
+name: Import Bounty Hunter
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-bounty-hunter.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: bounty-hunter-import
+jobs:
+  transfer:
+    if: github.repository == 'laluni5732-arch/Final-Repo' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      SOURCE: Ohio-Rizz/Bounty-Hunter-Game---Personal-
+      PIN: 7c00d4605b18f724b48cac1ccfb0b87ffdc04e96
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare files without replacing team work
+        shell: bash
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/game"
+          mkdir "$src"
+          git fetch --no-tags --depth=1 "https://github.com/$SOURCE.git" "$PIN"
+          git archive "$PIN" | tar -x -C "$src"
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          src = Path(os.environ['RUNNER_TEMP'])/'game'
+          old = 'https://github.com/'+os.environ['SOURCE']
+          new = 'https://github.com/laluni5732-arch/Final-Repo'
+          files = [f for f in src.rglob('*') if f.is_file()]
+          assert len(files)==1322
+          for f in files:
+              p = f.relative_to(src)
+              if any(x.is_symlink() for x in [p,*p.parents]):
+                  raise SystemExit('Symlink conflict '+str(p))
+              data = f.read_bytes()
+              if f.suffix == '.md':
+                  for route in ['/tree/main/', '/blob/main/', '/releases/tag/windows-1','/releases/tag/unity-13']:
+                      dest = '/releases/tag/v1.0.0' if route.startswith('/releases') else route
+                      data = data.replace((old+route).encode(),(new+dest).encode())
+              if str(p)=='README.md':
+                  marker = b'<!-- bounty-hunter-7c00d46 -->'
+                  original = p.read_bytes() if p.exists() else b''
+                  if marker in original: continue
+                  data = marker+b'\n[Play on itch.io](https://laluni5732-arch.itch.io/bounty-hunter)\n\n'+data+b'\n\n---\n\n'+original
+              elif p.exists():
+                  if p.read_bytes()!=data: raise SystemExit('File conflict '+str(p))
+                  continue
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_bytes(data)
+              p.chmod(f.stat().st_mode & 0o777)
+          PY
+          git add -f -- README.md Evidence Project Release Source 'Star Requirements'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -qm 'Import Bounty Hunter source, evidence, tests and itch.io link'
+          fi
+      - name: Verify and attach downloads to the existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release view v1.0.0 --json assets --jq '.assets[].name' > "$RUNNER_TEMP/existing"
+          for spec in windows-1:SHA256SUMS unity-13:UNITY-SHA256SUMS; do
+            sums=${spec#*:}
+            cp "Release/$sums" "$RUNNER_TEMP/"
+            read -r hash file < "Release/$sums"
+            curl -fsSL --retry 3 "https://github.com/$SOURCE/releases/download/${spec%:*}/$file" -o "$RUNNER_TEMP/$file"
+            (cd "$RUNNER_TEMP" && sha256sum -c "$sums")
+            for asset in "$file" "$sums"; do
+              if grep -Fxq "$asset" "$RUNNER_TEMP/existing"; then
+                gh release download v1.0.0 -p "$asset" -O - | cmp - "$RUNNER_TEMP/$asset"
+              else
+                gh release upload v1.0.0 "$RUNNER_TEMP/$asset"
+              fi
+            done
+          done
+          git push origin HEAD:main
