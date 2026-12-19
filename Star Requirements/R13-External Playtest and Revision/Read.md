@@ -1,4 +1,4 @@
-Cody Collins
+Cody 
 what did you think of the game overall?
 Pretty fun
 Was the game easy to understand and play?
@@ -34,3 +34,11 @@ The elevator panel is partly blocked by another object, which makes the bottom r
 6. What is one thing you would suggest to improve or change?
 The driving feels like skating. I'd make it feel more grounded and less slippery. Also fix the pacing of the tutorial narrator if possible.
 
+Cameron
+1. It's a great and fun game.
+2. It is very easy to understand and play.
+3. The controls are very easy to understand and use.
+4. Nothing confusing or difficult about the game to understand.
+5. I haven't experienced any bugs or glitches yet.
+6. I would suggest for some of the in-game sound effects to be changed.
+I would suggest for some of the in-game sound effects to be changed.
