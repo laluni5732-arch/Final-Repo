@@ -121,7 +121,7 @@
     },
     "evidence": {
       "core": {
-        "result": "Everything works",
+        "result": "Everything works. The game opens and operates as intended.",
         "test": "Opening up the game > Open to the main menu > It opens the game!!!",
         "link": "",
         "done": true
