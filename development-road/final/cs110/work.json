@@ -171,7 +171,7 @@
       "tests": {
         "result": "The Generation of the van in mission levels",
         "test": "Generate the van in the playarea of a mission >Placing the van where it needs to be >It was placed into a wall",
-        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R06-Reusable%20Dialogue%20or%20Interaction%20System",
+        "link": "https://github.com/laluni5732-arch/Final-Repo/tree/main/Star%20Requirements/R10-Automated%20Regression%20Tests",
         "done": true
       },
       "inventory": {
